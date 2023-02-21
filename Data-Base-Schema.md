@@ -21,7 +21,7 @@ The password will be hashed for security.
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
-| notebook_id | integer   | not null, foreign key |
+| notebook_id | integer   | foreign key           |
 | title       | string    | not null,             |
 | body        | string    | not null              |
 | created_at  | string    | not null              |
