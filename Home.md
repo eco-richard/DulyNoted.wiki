@@ -1,1 +1,1 @@
-Welcome to the aa-capstone wiki!
+Welcome to the DulyNoted wiki!
