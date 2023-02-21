@@ -3,6 +3,7 @@
 ## `users`
 
 | column name | data type | details               |
+| ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
 | first_name  | string    |                       |
 | last_name   | string    |                       |
@@ -17,6 +18,7 @@ The password will be hashed for security.
 ## `notes`
 
 | column name | data type | details               |
+| ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | notebook_id | integer   | not null, foreign key |
@@ -33,6 +35,7 @@ The password will be hashed for security.
 ## `notebooks`
 
 | column name | data type | details               |
+| ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | title       | string    | not null,             |
@@ -45,6 +48,7 @@ The password will be hashed for security.
 ## `tags`
 
 | column name | data type | details               |
+| ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
 | note_id     | intege    | not null, foreign key |
 | tag         | string    | not null,             |
